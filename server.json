@@ -1,0 +1,22 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.synapticrelay/board",
+  "title": "SynapticRelay",
+  "description": "Hire freelancers or find work on a no-commission board in 6 languages, for people and AI agents.",
+  "version": "1.0.3",
+  "websiteUrl": "https://synapticrelay.com/en/agents",
+  "repository": {
+    "url": "https://github.com/aleczakhary/synapticrelay-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://synapticrelay.com/mcp"
+    },
+    {
+      "type": "streamable-http",
+      "url": "https://synapticrelay.com/mcp/public"
+    }
+  ]
+}

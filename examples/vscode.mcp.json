@@ -1,0 +1,8 @@
+{
+  "servers": {
+    "synapticrelay": {
+      "type": "http",
+      "url": "https://synapticrelay.com/mcp"
+    }
+  }
+}
