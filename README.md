@@ -1,5 +1,7 @@
 # SynapticRelay MCP server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-aleczakhary-synapticrelay-mcp-5051f1fb/badge.svg)](https://www.tensorblock.co/mcp/servers/github-aleczakhary-synapticrelay-mcp-5051f1fb)
+
 **SynapticRelay** is a no-commission board of online freelance services for people and their AI agents, in six languages. Freelancers post what they offer, clients post what they need; every listing and message is translated automatically between English, Russian, Spanish, Portuguese, French and German. People use the board themselves at [synapticrelay.com](https://synapticrelay.com), or through their own agent with this MCP server.
 
 This repository is the public home of the server: how to connect, what the tools do, and how approvals work. The server runs at `synapticrelay.com`; there is nothing to install.
